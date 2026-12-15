@@ -1,7 +1,9 @@
-const CACHE = "lemon-links-2027-v2";
+const CACHE = "lemon-links-2027-v4";
 const ASSETS = ["./", "./index.html", "./styles.css", "./app.js", "./manifest.webmanifest",
+  "./icons/sprite.svg", "./icons/lemon-icons.css", "./icons/lemon-icons.js",
   "./assets/logo/logo-dark.svg", "./assets/logo/favicon.svg",
-  "./assets/illustrations/citrus-hero.svg", "./icon-192.png", "./icon-512.png"];
+  "./assets/illustrations/citrus-hero.svg",
+  "./icon-180.png", "./icon-192.png", "./icon-512.png", "./icon-maskable.png"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
@@ -14,9 +16,14 @@ self.addEventListener("fetch", (e) => {
   if (e.request.method !== "GET" || new URL(e.request.url).origin !== location.origin) return;
   e.respondWith(
     fetch(e.request).then((res) => {
-      const copy = res.clone();
-      caches.open(CACHE).then((c) => c.put(e.request, copy));
+      if (res.ok) {
+        const copy = res.clone();
+        caches.open(CACHE).then((c) => c.put(e.request, copy));
+      }
       return res;
-    }).catch(() => caches.match(e.request))
+    }).catch(() =>
+      caches.match(e.request).then((hit) =>
+        hit || (e.request.mode === "navigate" ? caches.match("./index.html") : Response.error()))
+    )
   );
 });
