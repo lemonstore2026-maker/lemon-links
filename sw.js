@@ -1,4 +1,4 @@
-const CACHE = "lemon-links-2027-v1";
+const CACHE = "lemon-links-2027-v2";
 const ASSETS = ["./", "./index.html", "./styles.css", "./app.js", "./manifest.webmanifest",
   "./assets/logo/logo-dark.svg", "./assets/logo/favicon.svg",
   "./assets/illustrations/citrus-hero.svg", "./icon-192.png", "./icon-512.png"];

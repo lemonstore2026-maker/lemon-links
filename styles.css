@@ -47,6 +47,7 @@ section{margin-top:38px}
 .card-txt{flex:1;min-width:0}
 .card-txt b{display:block;font-size:1.18rem;font-weight:800;line-height:1.45;color:var(--forest)}
 .card-txt small{display:block;color:var(--muted);font-weight:600;line-height:1.7;margin-top:2px}
+.phone{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
 .card-arrow{flex:0 0 auto;opacity:.45;transition:transform .2s ease,opacity .2s ease}
 .card:hover .card-arrow{opacity:1;transform:translateX(-4px)}
 .card-featured{background:var(--lime);border-color:var(--lime)}
