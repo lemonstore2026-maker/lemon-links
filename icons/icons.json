@@ -1,0 +1,1125 @@
+{
+  "name": "LEMON 2027 Icon Library",
+  "version": "1.0.0",
+  "grid": 24,
+  "sizes": [
+    16,
+    20,
+    24,
+    32,
+    48,
+    64
+  ],
+  "variants": [
+    "outline",
+    "filled",
+    "duotone"
+  ],
+  "stroke": 1.8,
+  "cornerStyle": "rounded",
+  "colors": {
+    "lime": "#C8F169",
+    "deepGreen": "#153D32",
+    "green": "#4D9B69",
+    "cream": "#F7F5E9",
+    "yellow": "#F4C94E",
+    "ink": "#202823"
+  },
+  "categories": [
+    {
+      "id": "general",
+      "labelAr": "عام",
+      "labelEn": "General"
+    },
+    {
+      "id": "customer",
+      "labelAr": "العميل",
+      "labelEn": "Customer"
+    },
+    {
+      "id": "delivery",
+      "labelAr": "التوصيل",
+      "labelEn": "Delivery"
+    },
+    {
+      "id": "stores",
+      "labelAr": "المحلات",
+      "labelEn": "Stores"
+    },
+    {
+      "id": "admin",
+      "labelAr": "الإدارة",
+      "labelEn": "Admin"
+    },
+    {
+      "id": "payment",
+      "labelAr": "الدفع",
+      "labelEn": "Payment"
+    },
+    {
+      "id": "communication",
+      "labelAr": "التواصل",
+      "labelEn": "Communication"
+    },
+    {
+      "id": "order-status",
+      "labelAr": "حالة الطلب",
+      "labelEn": "Order Status"
+    },
+    {
+      "id": "platform-categories",
+      "labelAr": "أقسام منصة ليمون",
+      "labelEn": "Platform Categories"
+    }
+  ],
+  "icons": [
+    {
+      "name": "home",
+      "category": "general",
+      "labelAr": "الرئيسية",
+      "keywords": "home بيت رئيسية",
+      "variants": {
+        "outline": "svg/outline/home.svg",
+        "filled": "svg/filled/home.svg",
+        "duotone": "svg/duotone/home.svg"
+      }
+    },
+    {
+      "name": "search",
+      "category": "general",
+      "labelAr": "بحث",
+      "keywords": "search بحث",
+      "variants": {
+        "outline": "svg/outline/search.svg",
+        "filled": "svg/filled/search.svg",
+        "duotone": "svg/duotone/search.svg"
+      }
+    },
+    {
+      "name": "menu",
+      "category": "general",
+      "labelAr": "القائمة",
+      "keywords": "menu قائمة همبرغر",
+      "variants": {
+        "outline": "svg/outline/menu.svg",
+        "filled": "svg/filled/menu.svg",
+        "duotone": "svg/duotone/menu.svg"
+      }
+    },
+    {
+      "name": "grid",
+      "category": "general",
+      "labelAr": "شبكة",
+      "keywords": "grid شبكة عرض",
+      "variants": {
+        "outline": "svg/outline/grid.svg",
+        "filled": "svg/filled/grid.svg",
+        "duotone": "svg/duotone/grid.svg"
+      }
+    },
+    {
+      "name": "list",
+      "category": "general",
+      "labelAr": "قائمة",
+      "keywords": "list قائمة",
+      "variants": {
+        "outline": "svg/outline/list.svg",
+        "filled": "svg/filled/list.svg",
+        "duotone": "svg/duotone/list.svg"
+      }
+    },
+    {
+      "name": "filter",
+      "category": "general",
+      "labelAr": "تصفية",
+      "keywords": "filter فلتر تصفية",
+      "variants": {
+        "outline": "svg/outline/filter.svg",
+        "filled": "svg/filled/filter.svg",
+        "duotone": "svg/duotone/filter.svg"
+      }
+    },
+    {
+      "name": "sort",
+      "category": "general",
+      "labelAr": "ترتيب",
+      "keywords": "sort ترتيب فرز",
+      "variants": {
+        "outline": "svg/outline/sort.svg",
+        "filled": "svg/filled/sort.svg",
+        "duotone": "svg/duotone/sort.svg"
+      }
+    },
+    {
+      "name": "arrow-right",
+      "category": "general",
+      "labelAr": "سهم يمين",
+      "keywords": "arrow سهم التالي",
+      "variants": {
+        "outline": "svg/outline/arrow-right.svg",
+        "filled": "svg/filled/arrow-right.svg",
+        "duotone": "svg/duotone/arrow-right.svg"
+      }
+    },
+    {
+      "name": "arrow-left",
+      "category": "general",
+      "labelAr": "سهم شمال",
+      "keywords": "arrow سهم السابق رجوع",
+      "variants": {
+        "outline": "svg/outline/arrow-left.svg",
+        "filled": "svg/filled/arrow-left.svg",
+        "duotone": "svg/duotone/arrow-left.svg"
+      }
+    },
+    {
+      "name": "chevron-down",
+      "category": "general",
+      "labelAr": "فتح لأسفل",
+      "keywords": "chevron سهم أسفل",
+      "variants": {
+        "outline": "svg/outline/chevron-down.svg",
+        "filled": "svg/filled/chevron-down.svg",
+        "duotone": "svg/duotone/chevron-down.svg"
+      }
+    },
+    {
+      "name": "plus",
+      "category": "general",
+      "labelAr": "إضافة",
+      "keywords": "plus إضافة زائد",
+      "variants": {
+        "outline": "svg/outline/plus.svg",
+        "filled": "svg/filled/plus.svg",
+        "duotone": "svg/duotone/plus.svg"
+      }
+    },
+    {
+      "name": "minus",
+      "category": "general",
+      "labelAr": "إنقاص",
+      "keywords": "minus ناقص",
+      "variants": {
+        "outline": "svg/outline/minus.svg",
+        "filled": "svg/filled/minus.svg",
+        "duotone": "svg/duotone/minus.svg"
+      }
+    },
+    {
+      "name": "check",
+      "category": "general",
+      "labelAr": "صح",
+      "keywords": "check تأكيد صح",
+      "variants": {
+        "outline": "svg/outline/check.svg",
+        "filled": "svg/filled/check.svg",
+        "duotone": "svg/duotone/check.svg"
+      }
+    },
+    {
+      "name": "x",
+      "category": "general",
+      "labelAr": "إغلاق",
+      "keywords": "close x إغلاق حذف",
+      "variants": {
+        "outline": "svg/outline/x.svg",
+        "filled": "svg/filled/x.svg",
+        "duotone": "svg/duotone/x.svg"
+      }
+    },
+    {
+      "name": "edit",
+      "category": "general",
+      "labelAr": "تعديل",
+      "keywords": "edit تعديل قلم",
+      "variants": {
+        "outline": "svg/outline/edit.svg",
+        "filled": "svg/filled/edit.svg",
+        "duotone": "svg/duotone/edit.svg"
+      }
+    },
+    {
+      "name": "trash",
+      "category": "general",
+      "labelAr": "حذف",
+      "keywords": "trash حذف سلة مهملات",
+      "variants": {
+        "outline": "svg/outline/trash.svg",
+        "filled": "svg/filled/trash.svg",
+        "duotone": "svg/duotone/trash.svg"
+      }
+    },
+    {
+      "name": "eye",
+      "category": "general",
+      "labelAr": "عرض",
+      "keywords": "eye عرض مشاهدة",
+      "variants": {
+        "outline": "svg/outline/eye.svg",
+        "filled": "svg/filled/eye.svg",
+        "duotone": "svg/duotone/eye.svg"
+      }
+    },
+    {
+      "name": "eye-off",
+      "category": "general",
+      "labelAr": "إخفاء",
+      "keywords": "eye hide إخفاء",
+      "variants": {
+        "outline": "svg/outline/eye-off.svg",
+        "filled": "svg/filled/eye-off.svg",
+        "duotone": "svg/duotone/eye-off.svg"
+      }
+    },
+    {
+      "name": "refresh",
+      "category": "general",
+      "labelAr": "تحديث",
+      "keywords": "refresh تحديث إعادة",
+      "variants": {
+        "outline": "svg/outline/refresh.svg",
+        "filled": "svg/filled/refresh.svg",
+        "duotone": "svg/duotone/refresh.svg"
+      }
+    },
+    {
+      "name": "download",
+      "category": "general",
+      "labelAr": "تنزيل",
+      "keywords": "download تنزيل تحميل",
+      "variants": {
+        "outline": "svg/outline/download.svg",
+        "filled": "svg/filled/download.svg",
+        "duotone": "svg/duotone/download.svg"
+      }
+    },
+    {
+      "name": "upload",
+      "category": "general",
+      "labelAr": "رفع",
+      "keywords": "upload رفع",
+      "variants": {
+        "outline": "svg/outline/upload.svg",
+        "filled": "svg/filled/upload.svg",
+        "duotone": "svg/duotone/upload.svg"
+      }
+    },
+    {
+      "name": "image",
+      "category": "general",
+      "labelAr": "صورة",
+      "keywords": "image صورة",
+      "variants": {
+        "outline": "svg/outline/image.svg",
+        "filled": "svg/filled/image.svg",
+        "duotone": "svg/duotone/image.svg"
+      }
+    },
+    {
+      "name": "drag-handle",
+      "category": "general",
+      "labelAr": "مقبض سحب",
+      "keywords": "drag سحب ترتيب مقبض",
+      "variants": {
+        "outline": "svg/outline/drag-handle.svg",
+        "filled": "svg/filled/drag-handle.svg",
+        "duotone": "svg/duotone/drag-handle.svg"
+      }
+    },
+    {
+      "name": "settings",
+      "category": "general",
+      "labelAr": "الإعدادات",
+      "keywords": "settings إعدادات ضبط",
+      "variants": {
+        "outline": "svg/outline/settings.svg",
+        "filled": "svg/filled/settings.svg",
+        "duotone": "svg/duotone/settings.svg"
+      }
+    },
+    {
+      "name": "bell",
+      "category": "general",
+      "labelAr": "الإشعارات",
+      "keywords": "bell إشعارات جرس تنبيه",
+      "variants": {
+        "outline": "svg/outline/bell.svg",
+        "filled": "svg/filled/bell.svg",
+        "duotone": "svg/duotone/bell.svg"
+      }
+    },
+    {
+      "name": "clock",
+      "category": "general",
+      "labelAr": "الوقت",
+      "keywords": "clock وقت ساعة",
+      "variants": {
+        "outline": "svg/outline/clock.svg",
+        "filled": "svg/filled/clock.svg",
+        "duotone": "svg/duotone/clock.svg"
+      }
+    },
+    {
+      "name": "calendar",
+      "category": "general",
+      "labelAr": "التقويم",
+      "keywords": "calendar تقويم تاريخ موعد",
+      "variants": {
+        "outline": "svg/outline/calendar.svg",
+        "filled": "svg/filled/calendar.svg",
+        "duotone": "svg/duotone/calendar.svg"
+      }
+    },
+    {
+      "name": "star",
+      "category": "general",
+      "labelAr": "تقييم",
+      "keywords": "star نجمة تقييم مفضلة",
+      "variants": {
+        "outline": "svg/outline/star.svg",
+        "filled": "svg/filled/star.svg",
+        "duotone": "svg/duotone/star.svg"
+      }
+    },
+    {
+      "name": "share",
+      "category": "general",
+      "labelAr": "مشاركة",
+      "keywords": "share مشاركة",
+      "variants": {
+        "outline": "svg/outline/share.svg",
+        "filled": "svg/filled/share.svg",
+        "duotone": "svg/duotone/share.svg"
+      }
+    },
+    {
+      "name": "info",
+      "category": "general",
+      "labelAr": "معلومات",
+      "keywords": "info معلومات",
+      "variants": {
+        "outline": "svg/outline/info.svg",
+        "filled": "svg/filled/info.svg",
+        "duotone": "svg/duotone/info.svg"
+      }
+    },
+    {
+      "name": "alert",
+      "category": "general",
+      "labelAr": "تنبيه",
+      "keywords": "alert تنبيه تحذير",
+      "variants": {
+        "outline": "svg/outline/alert.svg",
+        "filled": "svg/filled/alert.svg",
+        "duotone": "svg/duotone/alert.svg"
+      }
+    },
+    {
+      "name": "help",
+      "category": "general",
+      "labelAr": "مساعدة",
+      "keywords": "help مساعدة سؤال",
+      "variants": {
+        "outline": "svg/outline/help.svg",
+        "filled": "svg/filled/help.svg",
+        "duotone": "svg/duotone/help.svg"
+      }
+    },
+    {
+      "name": "user",
+      "category": "customer",
+      "labelAr": "حسابي",
+      "keywords": "user حساب مستخدم بروفايل",
+      "variants": {
+        "outline": "svg/outline/user.svg",
+        "filled": "svg/filled/user.svg",
+        "duotone": "svg/duotone/user.svg"
+      }
+    },
+    {
+      "name": "users",
+      "category": "customer",
+      "labelAr": "عملاء",
+      "keywords": "users عملاء مستخدمين فريق",
+      "variants": {
+        "outline": "svg/outline/users.svg",
+        "filled": "svg/filled/users.svg",
+        "duotone": "svg/duotone/users.svg"
+      }
+    },
+    {
+      "name": "heart",
+      "category": "customer",
+      "labelAr": "المفضلة",
+      "keywords": "heart مفضلة إعجاب",
+      "variants": {
+        "outline": "svg/outline/heart.svg",
+        "filled": "svg/filled/heart.svg",
+        "duotone": "svg/duotone/heart.svg"
+      }
+    },
+    {
+      "name": "location",
+      "category": "customer",
+      "labelAr": "الموقع",
+      "keywords": "location موقع عنوان دبوس",
+      "variants": {
+        "outline": "svg/outline/location.svg",
+        "filled": "svg/filled/location.svg",
+        "duotone": "svg/duotone/location.svg"
+      }
+    },
+    {
+      "name": "map",
+      "category": "customer",
+      "labelAr": "الخريطة",
+      "keywords": "map خريطة",
+      "variants": {
+        "outline": "svg/outline/map.svg",
+        "filled": "svg/filled/map.svg",
+        "duotone": "svg/duotone/map.svg"
+      }
+    },
+    {
+      "name": "bag",
+      "category": "customer",
+      "labelAr": "حقيبة تسوق",
+      "keywords": "bag شنطة حقيبة",
+      "variants": {
+        "outline": "svg/outline/bag.svg",
+        "filled": "svg/filled/bag.svg",
+        "duotone": "svg/duotone/bag.svg"
+      }
+    },
+    {
+      "name": "cart",
+      "category": "customer",
+      "labelAr": "السلة",
+      "keywords": "cart سلة عربة تسوق",
+      "variants": {
+        "outline": "svg/outline/cart.svg",
+        "filled": "svg/filled/cart.svg",
+        "duotone": "svg/duotone/cart.svg"
+      }
+    },
+    {
+      "name": "coupon",
+      "category": "customer",
+      "labelAr": "كوبون",
+      "keywords": "coupon كوبون خصم قسيمة",
+      "variants": {
+        "outline": "svg/outline/coupon.svg",
+        "filled": "svg/filled/coupon.svg",
+        "duotone": "svg/duotone/coupon.svg"
+      }
+    },
+    {
+      "name": "motorcycle",
+      "category": "delivery",
+      "labelAr": "موتوسيكل توصيل",
+      "keywords": "motorcycle موتوسيكل دليفري كابتن",
+      "variants": {
+        "outline": "svg/outline/motorcycle.svg",
+        "filled": "svg/filled/motorcycle.svg",
+        "duotone": "svg/duotone/motorcycle.svg"
+      }
+    },
+    {
+      "name": "tuktuk",
+      "category": "delivery",
+      "labelAr": "توكتوك",
+      "keywords": "tuktuk توكتوك مشوار نقل",
+      "variants": {
+        "outline": "svg/outline/tuktuk.svg",
+        "filled": "svg/filled/tuktuk.svg",
+        "duotone": "svg/duotone/tuktuk.svg"
+      }
+    },
+    {
+      "name": "truck",
+      "category": "delivery",
+      "labelAr": "شاحنة",
+      "keywords": "truck شاحنة نقل بضائع",
+      "variants": {
+        "outline": "svg/outline/truck.svg",
+        "filled": "svg/filled/truck.svg",
+        "duotone": "svg/duotone/truck.svg"
+      }
+    },
+    {
+      "name": "package",
+      "category": "delivery",
+      "labelAr": "طرد",
+      "keywords": "package طرد صندوق طلب",
+      "variants": {
+        "outline": "svg/outline/package.svg",
+        "filled": "svg/filled/package.svg",
+        "duotone": "svg/duotone/package.svg"
+      }
+    },
+    {
+      "name": "tracking",
+      "category": "delivery",
+      "labelAr": "تتبع الطلب",
+      "keywords": "tracking تتبع طلب موقع",
+      "variants": {
+        "outline": "svg/outline/tracking.svg",
+        "filled": "svg/filled/tracking.svg",
+        "duotone": "svg/duotone/tracking.svg"
+      }
+    },
+    {
+      "name": "route",
+      "category": "delivery",
+      "labelAr": "المسار",
+      "keywords": "route مسار طريق مشوار",
+      "variants": {
+        "outline": "svg/outline/route.svg",
+        "filled": "svg/filled/route.svg",
+        "duotone": "svg/duotone/route.svg"
+      }
+    },
+    {
+      "name": "store",
+      "category": "stores",
+      "labelAr": "محل",
+      "keywords": "store محل متجر",
+      "variants": {
+        "outline": "svg/outline/store.svg",
+        "filled": "svg/filled/store.svg",
+        "duotone": "svg/duotone/store.svg"
+      }
+    },
+    {
+      "name": "restaurant",
+      "category": "stores",
+      "labelAr": "مطعم",
+      "keywords": "restaurant مطعم أكل",
+      "variants": {
+        "outline": "svg/outline/restaurant.svg",
+        "filled": "svg/filled/restaurant.svg",
+        "duotone": "svg/duotone/restaurant.svg"
+      }
+    },
+    {
+      "name": "offer",
+      "category": "stores",
+      "labelAr": "عرض",
+      "keywords": "offer عرض خصم تخفيض",
+      "variants": {
+        "outline": "svg/outline/offer.svg",
+        "filled": "svg/filled/offer.svg",
+        "duotone": "svg/duotone/offer.svg"
+      }
+    },
+    {
+      "name": "open-sign",
+      "category": "stores",
+      "labelAr": "مفتوح الآن",
+      "keywords": "open مفتوح متاح",
+      "variants": {
+        "outline": "svg/outline/open-sign.svg",
+        "filled": "svg/filled/open-sign.svg",
+        "duotone": "svg/duotone/open-sign.svg"
+      }
+    },
+    {
+      "name": "dashboard",
+      "category": "admin",
+      "labelAr": "لوحة التحكم",
+      "keywords": "dashboard لوحة تحكم إدارة",
+      "variants": {
+        "outline": "svg/outline/dashboard.svg",
+        "filled": "svg/filled/dashboard.svg",
+        "duotone": "svg/duotone/dashboard.svg"
+      }
+    },
+    {
+      "name": "chart",
+      "category": "admin",
+      "labelAr": "تقارير",
+      "keywords": "chart رسم بياني تقارير إحصائيات",
+      "variants": {
+        "outline": "svg/outline/chart.svg",
+        "filled": "svg/filled/chart.svg",
+        "duotone": "svg/duotone/chart.svg"
+      }
+    },
+    {
+      "name": "chart-line",
+      "category": "admin",
+      "labelAr": "نمو المبيعات",
+      "keywords": "chart growth نمو مبيعات",
+      "variants": {
+        "outline": "svg/outline/chart-line.svg",
+        "filled": "svg/filled/chart-line.svg",
+        "duotone": "svg/duotone/chart-line.svg"
+      }
+    },
+    {
+      "name": "shield",
+      "category": "admin",
+      "labelAr": "حماية",
+      "keywords": "shield حماية أمان موثوق",
+      "variants": {
+        "outline": "svg/outline/shield.svg",
+        "filled": "svg/filled/shield.svg",
+        "duotone": "svg/duotone/shield.svg"
+      }
+    },
+    {
+      "name": "lock",
+      "category": "admin",
+      "labelAr": "قفل",
+      "keywords": "lock قفل كلمة سر أمان",
+      "variants": {
+        "outline": "svg/outline/lock.svg",
+        "filled": "svg/filled/lock.svg",
+        "duotone": "svg/duotone/lock.svg"
+      }
+    },
+    {
+      "name": "logout",
+      "category": "admin",
+      "labelAr": "تسجيل خروج",
+      "keywords": "logout خروج",
+      "variants": {
+        "outline": "svg/outline/logout.svg",
+        "filled": "svg/filled/logout.svg",
+        "duotone": "svg/duotone/logout.svg"
+      }
+    },
+    {
+      "name": "clipboard",
+      "category": "admin",
+      "labelAr": "طلبات/مهام",
+      "keywords": "clipboard مهام طلبات قائمة",
+      "variants": {
+        "outline": "svg/outline/clipboard.svg",
+        "filled": "svg/filled/clipboard.svg",
+        "duotone": "svg/duotone/clipboard.svg"
+      }
+    },
+    {
+      "name": "database",
+      "category": "admin",
+      "labelAr": "بيانات",
+      "keywords": "database بيانات قاعدة",
+      "variants": {
+        "outline": "svg/outline/database.svg",
+        "filled": "svg/filled/database.svg",
+        "duotone": "svg/duotone/database.svg"
+      }
+    },
+    {
+      "name": "wallet",
+      "category": "payment",
+      "labelAr": "المحفظة",
+      "keywords": "wallet محفظة رصيد",
+      "variants": {
+        "outline": "svg/outline/wallet.svg",
+        "filled": "svg/filled/wallet.svg",
+        "duotone": "svg/duotone/wallet.svg"
+      }
+    },
+    {
+      "name": "cash",
+      "category": "payment",
+      "labelAr": "كاش",
+      "keywords": "cash نقدي كاش فلوس",
+      "variants": {
+        "outline": "svg/outline/cash.svg",
+        "filled": "svg/filled/cash.svg",
+        "duotone": "svg/duotone/cash.svg"
+      }
+    },
+    {
+      "name": "card",
+      "category": "payment",
+      "labelAr": "بطاقة",
+      "keywords": "card بطاقة دفع فيزا",
+      "variants": {
+        "outline": "svg/outline/card.svg",
+        "filled": "svg/filled/card.svg",
+        "duotone": "svg/duotone/card.svg"
+      }
+    },
+    {
+      "name": "receipt",
+      "category": "payment",
+      "labelAr": "فاتورة",
+      "keywords": "receipt فاتورة إيصال",
+      "variants": {
+        "outline": "svg/outline/receipt.svg",
+        "filled": "svg/filled/receipt.svg",
+        "duotone": "svg/duotone/receipt.svg"
+      }
+    },
+    {
+      "name": "percent",
+      "category": "payment",
+      "labelAr": "نسبة/خصم",
+      "keywords": "percent نسبة خصم",
+      "variants": {
+        "outline": "svg/outline/percent.svg",
+        "filled": "svg/filled/percent.svg",
+        "duotone": "svg/duotone/percent.svg"
+      }
+    },
+    {
+      "name": "phone",
+      "category": "communication",
+      "labelAr": "اتصال",
+      "keywords": "phone تليفون اتصال مكالمة",
+      "variants": {
+        "outline": "svg/outline/phone.svg",
+        "filled": "svg/filled/phone.svg",
+        "duotone": "svg/duotone/phone.svg"
+      }
+    },
+    {
+      "name": "whatsapp",
+      "category": "communication",
+      "labelAr": "واتساب",
+      "keywords": "whatsapp واتساب رسالة",
+      "variants": {
+        "outline": "svg/outline/whatsapp.svg",
+        "filled": "svg/filled/whatsapp.svg",
+        "duotone": "svg/duotone/whatsapp.svg"
+      }
+    },
+    {
+      "name": "chat",
+      "category": "communication",
+      "labelAr": "محادثة",
+      "keywords": "chat محادثة رسائل شات",
+      "variants": {
+        "outline": "svg/outline/chat.svg",
+        "filled": "svg/filled/chat.svg",
+        "duotone": "svg/duotone/chat.svg"
+      }
+    },
+    {
+      "name": "support",
+      "category": "communication",
+      "labelAr": "الدعم",
+      "keywords": "support دعم خدمة عملاء سماعة",
+      "variants": {
+        "outline": "svg/outline/support.svg",
+        "filled": "svg/filled/support.svg",
+        "duotone": "svg/duotone/support.svg"
+      }
+    },
+    {
+      "name": "mail",
+      "category": "communication",
+      "labelAr": "بريد",
+      "keywords": "mail بريد إيميل رسالة",
+      "variants": {
+        "outline": "svg/outline/mail.svg",
+        "filled": "svg/filled/mail.svg",
+        "duotone": "svg/duotone/mail.svg"
+      }
+    },
+    {
+      "name": "status-pending",
+      "category": "order-status",
+      "labelAr": "قيد الانتظار",
+      "keywords": "pending انتظار طلب جديد",
+      "variants": {
+        "outline": "svg/outline/status-pending.svg",
+        "filled": "svg/filled/status-pending.svg",
+        "duotone": "svg/duotone/status-pending.svg"
+      }
+    },
+    {
+      "name": "status-confirmed",
+      "category": "order-status",
+      "labelAr": "تم التأكيد",
+      "keywords": "confirmed مؤكد قبول",
+      "variants": {
+        "outline": "svg/outline/status-confirmed.svg",
+        "filled": "svg/filled/status-confirmed.svg",
+        "duotone": "svg/duotone/status-confirmed.svg"
+      }
+    },
+    {
+      "name": "status-preparing",
+      "category": "order-status",
+      "labelAr": "قيد التجهيز",
+      "keywords": "preparing تجهيز تحضير",
+      "variants": {
+        "outline": "svg/outline/status-preparing.svg",
+        "filled": "svg/filled/status-preparing.svg",
+        "duotone": "svg/duotone/status-preparing.svg"
+      }
+    },
+    {
+      "name": "status-on-way",
+      "category": "order-status",
+      "labelAr": "في الطريق",
+      "keywords": "on way في الطريق مع الكابتن",
+      "variants": {
+        "outline": "svg/outline/status-on-way.svg",
+        "filled": "svg/filled/status-on-way.svg",
+        "duotone": "svg/duotone/status-on-way.svg"
+      }
+    },
+    {
+      "name": "status-delivered",
+      "category": "order-status",
+      "labelAr": "تم التوصيل",
+      "keywords": "delivered تم التوصيل وصل",
+      "variants": {
+        "outline": "svg/outline/status-delivered.svg",
+        "filled": "svg/filled/status-delivered.svg",
+        "duotone": "svg/duotone/status-delivered.svg"
+      }
+    },
+    {
+      "name": "status-cancelled",
+      "category": "order-status",
+      "labelAr": "ملغي",
+      "keywords": "cancelled ملغي إلغاء",
+      "variants": {
+        "outline": "svg/outline/status-cancelled.svg",
+        "filled": "svg/filled/status-cancelled.svg",
+        "duotone": "svg/duotone/status-cancelled.svg"
+      }
+    },
+    {
+      "name": "cat-mobiles",
+      "category": "platform-categories",
+      "labelAr": "موبايلات",
+      "keywords": "قسم موبايلات mobiles",
+      "variants": {
+        "outline": "svg/outline/cat-mobiles.svg",
+        "filled": "svg/filled/cat-mobiles.svg",
+        "duotone": "svg/duotone/cat-mobiles.svg"
+      }
+    },
+    {
+      "name": "cat-electronics",
+      "category": "platform-categories",
+      "labelAr": "إلكترونيات",
+      "keywords": "قسم إلكترونيات electronics",
+      "variants": {
+        "outline": "svg/outline/cat-electronics.svg",
+        "filled": "svg/filled/cat-electronics.svg",
+        "duotone": "svg/duotone/cat-electronics.svg"
+      }
+    },
+    {
+      "name": "cat-grocery",
+      "category": "platform-categories",
+      "labelAr": "السوبر ماركت",
+      "keywords": "قسم السوبر ماركت grocery",
+      "variants": {
+        "outline": "svg/outline/cat-grocery.svg",
+        "filled": "svg/filled/cat-grocery.svg",
+        "duotone": "svg/duotone/cat-grocery.svg"
+      }
+    },
+    {
+      "name": "cat-home",
+      "category": "platform-categories",
+      "labelAr": "مستلزمات المنزل",
+      "keywords": "قسم مستلزمات المنزل home",
+      "variants": {
+        "outline": "svg/outline/cat-home.svg",
+        "filled": "svg/filled/cat-home.svg",
+        "duotone": "svg/duotone/cat-home.svg"
+      }
+    },
+    {
+      "name": "cat-fashion",
+      "category": "platform-categories",
+      "labelAr": "الموضة",
+      "keywords": "قسم الموضة fashion",
+      "variants": {
+        "outline": "svg/outline/cat-fashion.svg",
+        "filled": "svg/filled/cat-fashion.svg",
+        "duotone": "svg/duotone/cat-fashion.svg"
+      }
+    },
+    {
+      "name": "cat-appliances",
+      "category": "platform-categories",
+      "labelAr": "الأجهزة المنزلية",
+      "keywords": "قسم الأجهزة المنزلية appliances",
+      "variants": {
+        "outline": "svg/outline/cat-appliances.svg",
+        "filled": "svg/filled/cat-appliances.svg",
+        "duotone": "svg/duotone/cat-appliances.svg"
+      }
+    },
+    {
+      "name": "cat-perfumes",
+      "category": "platform-categories",
+      "labelAr": "العطور",
+      "keywords": "قسم العطور perfumes",
+      "variants": {
+        "outline": "svg/outline/cat-perfumes.svg",
+        "filled": "svg/filled/cat-perfumes.svg",
+        "duotone": "svg/duotone/cat-perfumes.svg"
+      }
+    },
+    {
+      "name": "cat-food",
+      "category": "platform-categories",
+      "labelAr": "أكل وشرب",
+      "keywords": "قسم أكل وشرب food",
+      "variants": {
+        "outline": "svg/outline/cat-food.svg",
+        "filled": "svg/filled/cat-food.svg",
+        "duotone": "svg/duotone/cat-food.svg"
+      }
+    },
+    {
+      "name": "cat-stationery",
+      "category": "platform-categories",
+      "labelAr": "قرطاسية",
+      "keywords": "قسم قرطاسية stationery",
+      "variants": {
+        "outline": "svg/outline/cat-stationery.svg",
+        "filled": "svg/filled/cat-stationery.svg",
+        "duotone": "svg/duotone/cat-stationery.svg"
+      }
+    },
+    {
+      "name": "cat-pharmacy",
+      "category": "platform-categories",
+      "labelAr": "صيدلية",
+      "keywords": "قسم صيدلية pharmacy",
+      "variants": {
+        "outline": "svg/outline/cat-pharmacy.svg",
+        "filled": "svg/filled/cat-pharmacy.svg",
+        "duotone": "svg/duotone/cat-pharmacy.svg"
+      }
+    },
+    {
+      "name": "cat-mishwar",
+      "category": "platform-categories",
+      "labelAr": "ليمون مشوار",
+      "keywords": "قسم ليمون مشوار mishwar",
+      "variants": {
+        "outline": "svg/outline/cat-mishwar.svg",
+        "filled": "svg/filled/cat-mishwar.svg",
+        "duotone": "svg/duotone/cat-mishwar.svg"
+      }
+    },
+    {
+      "name": "cat-printgifts",
+      "category": "platform-categories",
+      "labelAr": "هدايا وطباعة حرارية",
+      "keywords": "قسم هدايا وطباعة حرارية printgifts",
+      "variants": {
+        "outline": "svg/outline/cat-printgifts.svg",
+        "filled": "svg/filled/cat-printgifts.svg",
+        "duotone": "svg/duotone/cat-printgifts.svg"
+      }
+    },
+    {
+      "name": "cat-student",
+      "category": "platform-categories",
+      "labelAr": "أعمال الطالب",
+      "keywords": "قسم أعمال الطالب student",
+      "variants": {
+        "outline": "svg/outline/cat-student.svg",
+        "filled": "svg/filled/cat-student.svg",
+        "duotone": "svg/duotone/cat-student.svg"
+      }
+    },
+    {
+      "name": "cat-services",
+      "category": "platform-categories",
+      "labelAr": "خدمات منزلية وصيانة",
+      "keywords": "قسم خدمات منزلية وصيانة services",
+      "variants": {
+        "outline": "svg/outline/cat-services.svg",
+        "filled": "svg/filled/cat-services.svg",
+        "duotone": "svg/duotone/cat-services.svg"
+      }
+    },
+    {
+      "name": "cat-toys",
+      "category": "platform-categories",
+      "labelAr": "ألعاب",
+      "keywords": "قسم ألعاب toys",
+      "variants": {
+        "outline": "svg/outline/cat-toys.svg",
+        "filled": "svg/filled/cat-toys.svg",
+        "duotone": "svg/duotone/cat-toys.svg"
+      }
+    },
+    {
+      "name": "cat-sports",
+      "category": "platform-categories",
+      "labelAr": "رياضة",
+      "keywords": "قسم رياضة sports",
+      "variants": {
+        "outline": "svg/outline/cat-sports.svg",
+        "filled": "svg/filled/cat-sports.svg",
+        "duotone": "svg/duotone/cat-sports.svg"
+      }
+    },
+    {
+      "name": "cat-cars",
+      "category": "platform-categories",
+      "labelAr": "سيارات وقطع غيار",
+      "keywords": "قسم سيارات وقطع غيار cars",
+      "variants": {
+        "outline": "svg/outline/cat-cars.svg",
+        "filled": "svg/filled/cat-cars.svg",
+        "duotone": "svg/duotone/cat-cars.svg"
+      }
+    },
+    {
+      "name": "cat-butchery",
+      "category": "platform-categories",
+      "labelAr": "جزارة ولحوم ودواجن",
+      "keywords": "قسم جزارة ولحوم ودواجن butchery",
+      "variants": {
+        "outline": "svg/outline/cat-butchery.svg",
+        "filled": "svg/filled/cat-butchery.svg",
+        "duotone": "svg/duotone/cat-butchery.svg"
+      }
+    },
+    {
+      "name": "cat-vegetables",
+      "category": "platform-categories",
+      "labelAr": "خضار وفاكهة",
+      "keywords": "قسم خضار وفاكهة vegetables",
+      "variants": {
+        "outline": "svg/outline/cat-vegetables.svg",
+        "filled": "svg/filled/cat-vegetables.svg",
+        "duotone": "svg/duotone/cat-vegetables.svg"
+      }
+    },
+    {
+      "name": "cat-beauty",
+      "category": "platform-categories",
+      "labelAr": "صالونات تجميل",
+      "keywords": "قسم صالونات تجميل beauty",
+      "variants": {
+        "outline": "svg/outline/cat-beauty.svg",
+        "filled": "svg/filled/cat-beauty.svg",
+        "duotone": "svg/duotone/cat-beauty.svg"
+      }
+    },
+    {
+      "name": "cat-souq",
+      "category": "platform-categories",
+      "labelAr": "باعة سوق الخميس",
+      "keywords": "قسم باعة سوق الخميس souq",
+      "variants": {
+        "outline": "svg/outline/cat-souq.svg",
+        "filled": "svg/filled/cat-souq.svg",
+        "duotone": "svg/duotone/cat-souq.svg"
+      }
+    }
+  ],
+  "count": 95,
+  "usage": "<svg class=\"lemon-icon\" width=\"24\" height=\"24\"><use href=\"sprite.svg#lemon-home-outline\"/></svg>",
+  "notes": "مصدر واحد معتمد: أيقونة واحدة لكل وظيفة في جميع اللوحات. SVG حقيقية، لا PNG ولا Emoji."
+}
